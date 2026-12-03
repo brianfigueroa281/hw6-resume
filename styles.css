@@ -1,0 +1,74 @@
+/* Color Palette
+#1E2230 - color 1 (dark navy: header & footer)
+#ECEFF3 - color 2 (light gray: work experience)
+#D5DCE5 - color 3 (blue gray: education)
+#E63946 - color 4 (red accent: links)
+*/
+
+/* Global styles
+------------------------------------*/
+body {
+    /* Link test from step 3b: background: lightblue; */
+    font-family: 'Inter', Arial, sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1E2230;
+}
+
+h1,
+h2 {
+    font-family: 'Exo 2', Arial, sans-serif;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 56px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+h3 {
+    font-family: 'Inter', Arial, sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+a {
+    color: #E63946;
+    font-weight: 600;
+}
+
+
+/* Header & Footer
+------------------------------------*/
+.intro,
+footer {
+    background-color: #1E2230;
+    color: #ECEFF3;
+}
+
+.intro h2 {
+    font-weight: 600;
+    color: #D5DCE5;
+}
+
+footer p {
+    color: #D5DCE5;
+}
+
+
+/* Work Experience
+------------------------------------*/
+.work {
+    background-color: #ECEFF3;
+}
+
+
+/* Education
+------------------------------------*/
+.education {
+    background-color: #D5DCE5;
+}
